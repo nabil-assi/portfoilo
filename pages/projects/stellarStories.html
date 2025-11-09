@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StellarStories – NASA Space Apps 2025</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f5f7f9;
+      color: #2f3e46;
+    }
+
+    .project-header {
+      background: linear-gradient(135deg, #1a237e, #3949ab);
+      color: white;
+      padding: 4rem 1rem 2rem;
+      text-align: center;
+      border-radius: 0 0 2rem 2rem;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    .project-header h1 {
+      font-weight: 700;
+      font-size: 2.5rem;
+    }
+
+    .project-header p {
+      font-size: 1.2rem;
+    }
+
+    .btn-custom {
+      border-radius: 50px;
+      font-weight: 600;
+    }
+
+    .btn-light.btn-custom {
+      color: #1a237e;
+    }
+
+    .section-title {
+      color: #283593;
+      font-weight: 700;
+      margin-bottom: 2rem;
+    }
+
+    .screenshot-card {
+      border: none;
+      border-radius: 1rem;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      transition: all 0.3s ease-in-out;
+      overflow: hidden;
+    }
+
+    .screenshot-card:hover {
+      transform: scale(1.03);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    }
+
+    .screenshot-card img {
+      width: 100%;
+      max-height: 400px;
+      object-fit: contain;
+    }
+
+    .version-section {
+      background: #e8eaf6;
+      padding: 3rem 1rem;
+      border-radius: 1.5rem;
+    }
+
+    footer {
+      background: #0d1b2a;
+      color: white;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <section class="project-header mb-5"
+    style="background: url('../../assets/images/stellar_bg.jpg') center/cover no-repeat; background-color: rgba(0,0,64,0.7); background-blend-mode: multiply;">
+    <div class="container text-center text-white py-5">
+      <h1 class="fw-bold">🌠 StellarStories</h1>
+      <p class="lead mt-3" style="color: #e0e0e0;">
+        An interactive storytelling platform that transforms NASA space data into engaging visual experiences.  
+        Built for NASA Space Apps Challenge 2025 — bridging data, creativity, and cosmic curiosity.
+      </p>
+
+      <div class="row justify-content-center mt-4">
+        <div class="col-auto">
+          <a href="https://github.com/nabil-assi/StellarStories-SpaceApps-2025" target="_blank"
+            class="btn btn-outline-light btn-lg btn-custom me-2">
+            <i class="bi bi-github"></i> GitHub
+          </a>
+        </div>
+        <div class="col-auto">
+          <a href="#" target="_blank" class="btn btn-light btn-lg btn-custom text-dark">
+            <i class="bi bi-box-arrow-up-right"></i> Live Demo
+          </a>
+        </div>
+      </div>
+
+      <div class="mt-5">
+        <h5 class="fw-semibold">🚀 Key Features & Highlights</h5>
+        <ul class="list-unstyled mt-3" style="color: #d0d0d0;">
+          <li><i class="bi bi-check-circle-fill text-light me-2"></i> Dynamic 3D visualizations of planets & galaxies</li>
+          <li><i class="bi bi-check-circle-fill text-light me-2"></i> Real-time NASA API data integration</li>
+          <li><i class="bi bi-check-circle-fill text-light me-2"></i> Story-driven exploration of astronomical events</li>
+          <li><i class="bi bi-check-circle-fill text-light me-2"></i> Educational mode with narrated cosmic facts</li>
+          <li><i class="bi bi-check-circle-fill text-light me-2"></i> Built with React, Three.js, and NASA datasets</li>
+          <li><i class="bi bi-check-circle-fill text-light me-2"></i> Responsive interface optimized for mobile and desktop</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREENSHOTS -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-5 text-dark">📸 Screenshots & Features</h2>
+
+      <div class="row gy-5">
+        <div class="col-md-6">
+          <img src="../../assets/images/stellar/home.png" alt="Home Page" class="img-fluid rounded shadow-sm mb-3">
+          <h5 class="fw-bold text-primary"><i class="bi bi-globe2"></i> Immersive Home Interface</h5>
+          <p class="text-muted">Navigate through a universe of data with smooth animations and cosmic visuals.</p>
+        </div>
+
+        <div class="col-md-6">
+          <img src="../../assets/images/stellar/image2.png" alt="Story Mode"
+            class="img-fluid rounded shadow-sm mb-3">
+          <h5 class="fw-bold text-primary"><i class="bi bi-journal-richtext"></i> Interactive Story Mode</h5>
+          <p class="text-muted">Explore scientific discoveries told as captivating stories powered by NASA APIs.</p>
+        </div>
+
+        <div class="col-md-6">
+          <img src="../../assets/images/stellar/image4.png" alt="3D Planet View"
+            class="img-fluid rounded shadow-sm mb-3">
+          <h5 class="fw-bold text-primary"><i class="bi bi-moon-stars"></i> 3D Planetary Exploration</h5>
+          <p class="text-muted">Zoom into planets and learn about their unique features using 3D rendering.</p>
+        </div>
+
+        <div class="col-md-6">
+          <img src="../../assets/images/stellar/quiz.png" alt="Data Insights"
+            class="img-fluid rounded shadow-sm mb-3">
+          <h5 class="fw-bold text-primary"><i class="bi bi-bar-chart"></i> Quiz</h5>
+          <p class="text-muted">Test the information viewed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VERSIONS -->
+  <section class="version-section mt-5 py-5 bg-white">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-5 text-dark">🧩 Versions Overview</h2>
+      <div class="row row-cols-1 row-cols-md-2 g-4 justify-content-center">
+        <div class="col">
+          <div class="border rounded p-4 shadow-sm h-100">
+            <h4 class="text-success fw-bold">✅ Version 1.0</h4>
+            <ul class="text-start mt-3 text-muted">
+              <li><i class="bi bi-check-circle-fill text-success me-2"></i> Core story-based interface</li>
+              <li><i class="bi bi-check-circle-fill text-success me-2"></i> NASA API integration</li>
+              <li><i class="bi bi-check-circle-fill text-success me-2"></i> Planetary 3D viewer</li>
+              <li><i class="bi bi-check-circle-fill text-success me-2"></i> Space events timeline</li>
+              <li><i class="bi bi-check-circle-fill text-success me-2"></i> Responsive design</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="border rounded p-4 shadow-sm h-100 bg-light">
+            <h4 class="text-primary fw-bold">🚀 Version 2.0 (Coming Soon)</h4>
+            <ul class="text-start mt-3 text-muted">
+              <li><i class="bi bi-stars text-primary me-2"></i> AI-driven storytelling assistant</li>
+              <li><i class="bi bi-stars text-primary me-2"></i> Multi-language voice narration</li>
+              <li><i class="bi bi-stars text-primary me-2"></i> Interactive astronomy quizzes</li>
+              <li><i class="bi bi-stars text-primary me-2"></i> Collaborative exploration mode</li>
+              <li><i class="bi bi-stars text-primary me-2"></i> Expanded data visualizations</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-4 bg-dark text-center text-white mt-5">
+    <div class="container">
+      <a href="../../index.html" class="btn btn-outline-light btn-lg btn-custom mb-3">← Back to Projects</a>
+      <p class="mb-0">© 2025 StellarStories — NASA Space Apps Project 🌌 by Nabil Assi & Team</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

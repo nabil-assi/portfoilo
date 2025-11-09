@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pharmacy Management System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f5f7f9;
+            color: #2f3e46;
+        }
+
+        .project-header {
+            background: linear-gradient(135deg, #00695c, #26a69a);
+            color: white;
+            padding: 4rem 1rem 2rem;
+            text-align: center;
+            border-radius: 0 0 2rem 2rem;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        .project-header h1 {
+            font-weight: 700;
+            font-size: 2.5rem;
+        }
+
+        .project-header p {
+            font-size: 1.2rem;
+        }
+
+        .btn-custom {
+            border-radius: 50px;
+            font-weight: 600;
+        }
+
+        .btn-light.btn-custom {
+            color: #004d40;
+        }
+
+        .section-title {
+            color: #00796b;
+            font-weight: 700;
+            margin-bottom: 2rem;
+        }
+
+        .screenshot-card {
+            border: none;
+            border-radius: 1rem;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease-in-out;
+            overflow: hidden;
+        }
+
+        .screenshot-card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+        }
+
+        .screenshot-card img {
+            width: 100%;
+            max-height: 400px;
+            object-fit: contain;
+        }
+
+        .screenshot-card .card-body {
+            padding: 1.2rem 1.5rem;
+        }
+
+        .screenshot-card h5 {
+            color: #00796b;
+            font-weight: 700;
+        }
+
+        .version-section {
+            background: #e0f2f1;
+            padding: 3rem 1rem;
+            border-radius: 1.5rem;
+        }
+
+        .version-box {
+            background: white;
+            border-radius: 1rem;
+            padding: 2rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .version-box h4 {
+            color: #00897b;
+            font-weight: 700;
+        }
+
+        footer {
+            background: #ffffff;
+            border-top: 1px solid #ddd;
+            padding: 2rem 1rem;
+            font-size: 0.9rem;
+            color: #607d8b;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="project-header mb-5"
+        style="background: url('../../assets/images/pharmacy_bg.jpg') center/cover no-repeat; background-color: rgba(0, 0, 0, 0.75); background-blend-mode: multiply;">
+        <div class="container text-center text-white py-5">
+            <h1 class="fw-bold">Pharmacy Management System</h1>
+            <p class="lead mt-3" style="color: #e0e0e0;">
+                A streamlined, user-friendly platform for managing pharmacy operations — including inventory, sales,
+                staff roles, and real-time analytics. Built with Node.js, Express, MySQL, and EJS for speed, security,
+                and maintainability.
+            </p>
+
+            <div class="row justify-content-center mt-4">
+                <div class="col-auto">
+                    <a href="https://github.com/nabil-assi/Pharmacy-Managment-System" target="_blank"
+                        class="btn btn-outline-light btn-lg btn-custom me-2">
+                        <i class="bi bi-github"></i> GitHub
+                    </a>
+                </div>
+                <div class="col-auto">
+                    <a href="#" target="_blank" class="btn btn-light btn-lg btn-custom text-dark">
+                        <i class="bi bi-box-arrow-up-right"></i> Live Demo
+                    </a>
+                </div>
+            </div>
+
+            <div class="mt-5">
+                <h5 class="fw-semibold">✨ Core Features & Highlights</h5>
+                <ul class="list-unstyled mt-3" style="color: #d0d0d0;">
+                    <li><i class="bi bi-check-circle-fill text-light me-2"></i> Secure login system with Admin & Staff
+                        roles</li>
+                    <li><i class="bi bi-check-circle-fill text-light me-2"></i> Role-based access to modules and actions
+                    </li>
+                    <li><i class="bi bi-check-circle-fill text-light me-2"></i> Inventory control: add/edit/delete
+                        medicines, track stock</li>
+                    <li><i class="bi bi-check-circle-fill text-light me-2"></i> Sales module: create orders, manage
+                        customers, print receipts</li>
+                    <li><i class="bi bi-check-circle-fill text-light me-2"></i> Dashboard with real-time stats (sales,
+                        alerts, invoices)</li>
+                    <li><i class="bi bi-check-circle-fill text-light me-2"></i> Search & filter for medicines,
+                        customers, and history</li>
+                    <li><i class="bi bi-check-circle-fill text-light me-2"></i> Responsive layout optimized for desktop
+                        and mobile</li>
+                    <li><i class="bi bi-check-circle-fill text-light me-2"></i> Environment-based config with secure
+                        session handling</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5 text-dark">📸 Screenshots & Features</h2>
+
+            <!-- Feature Block -->
+            <div class="row gy-5">
+                <!-- Login -->
+                <div class="col-md-6">
+                    <img src="../../assets/images/pharmacy/login.png" alt="Login Page"
+                        class="img-fluid rounded shadow-sm mb-3">
+                    <h5 class="fw-bold text-primary"><i class="bi bi-shield-lock"></i> Secure Login</h5>
+                    <p class="text-muted">Password recovery, session handling, and role-based access for Admin and
+                        Staff.</p>
+                </div>
+
+                <!-- Dashboard -->
+                <div class="col-md-6">
+                    <img src="../../assets/images/pharmacy/dashboard.png" alt="Dashboard"
+                        class="img-fluid rounded shadow-sm mb-3">
+                    <h5 class="fw-bold text-primary"><i class="bi bi-speedometer2"></i> Dashboard Overview</h5>
+                    <p class="text-muted">Real-time stats for sales, inventory, and performance insights.</p>
+                </div>
+
+                <!-- Medicines -->
+                <div class="col-md-6">
+                    <img src="../../assets/images/pharmacy/medicines.png" alt="Medicines"
+                        class="img-fluid rounded shadow-sm mb-3">
+                    <h5 class="fw-bold text-primary"><i class="bi bi-capsule"></i> Medicine Management</h5>
+                    <p class="text-muted">Add, edit, and track medicines with expiry and supplier details.</p>
+                </div>
+
+                <!-- Sales -->
+                <div class="col-md-6">
+                    <img src="../../assets/images/pharmacy/sales.png" alt="Sales"
+                        class="img-fluid rounded shadow-sm mb-3">
+                    <h5 class="fw-bold text-primary"><i class="bi bi-cash-stack"></i> Sales & Invoicing</h5>
+                    <p class="text-muted">Create orders, print receipts, and monitor daily transactions.</p>
+                </div>
+
+                <!-- Customers -->
+                <div class="col-md-6">
+                    <img src="../../assets/images/pharmacy/customers.png" alt="Customers"
+                        class="img-fluid rounded shadow-sm mb-3">
+                    <h5 class="fw-bold text-primary"><i class="bi bi-people"></i> Customer Records</h5>
+                    <p class="text-muted">Access prescription history, contact details, and visit logs.</p>
+                </div>
+
+                <!-- Settings -->
+                <div class="col-md-6">
+                    <img src="../../assets/images/pharmacy/settings.png" alt="Settings"
+                        class="img-fluid rounded shadow-sm mb-3">
+                    <h5 class="fw-bold text-primary"><i class="bi bi-gear"></i> System Settings</h5>
+                    <p class="text-muted">Control user roles, pharmacy info, and system configurations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="version-section mt-5 py-5 bg-white">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-5 text-dark">🧩 Versions Overview</h2>
+            <div class="row row-cols-1 row-cols-md-2 g-4 justify-content-center">
+                <!-- Version 1.0 -->
+                <div class="col">
+                    <div class="border rounded p-4 shadow-sm h-100">
+                        <h4 class="text-success fw-bold">✅ Version 1.0</h4>
+                        <ul class="text-start mt-3 text-muted">
+                            <li><i class="bi bi-check-circle-fill text-success me-2"></i> Inventory & medicine
+                                management</li>
+                            <li><i class="bi bi-check-circle-fill text-success me-2"></i> Sales module with invoice
+                                printing</li>
+                            <li><i class="bi bi-check-circle-fill text-success me-2"></i> Secure login & password
+                                recovery</li>
+                            <li><i class="bi bi-check-circle-fill text-success me-2"></i> Role-based access (Admin /
+                                Staff)</li>
+                            <li><i class="bi bi-check-circle-fill text-success me-2"></i> Responsive dashboard with live
+                                stats</li>
+                            <li><i class="bi bi-check-circle-fill text-success me-2"></i> Staff activity logs & audit trail</li>
+
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Version 2.0 -->
+                <div class="col">
+                    <div class="border rounded p-4 shadow-sm h-100 bg-light">
+                        <h4 class="text-primary fw-bold">🚀 Version 2.0 (Coming Soon)</h4>
+                        <ul class="text-start mt-3 text-muted">
+                            <li><i class="bi bi-stars text-primary me-2"></i> Barcode scanner integration</li>
+                            <li><i class="bi bi-stars text-primary me-2"></i> AI-powered prescription assistant</li>
+                            <li><i class="bi bi-stars text-primary me-2"></i> Multi-branch cloud synchronization</li>
+                            <li><i class="bi bi-stars text-primary me-2"></i> Advanced analytics & visual charts</li>
+                            <li><i class="bi bi-stars text-primary me-2"></i> Enhanced UX & faster navigation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-4 bg-dark text-center text-white mt-5">
+        <div class="container">
+            <a href="../../index.html" class="btn btn-outline-light btn-lg btn-custom mb-3">← Back to Projects</a>
+            <p class="mb-0">© 2025 Pharmacy Management — Built with 💚 by Nabil Assi</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
